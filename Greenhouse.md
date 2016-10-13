@@ -39,13 +39,13 @@ If you don't want to use git, you can manually download a snapshot of the source
 ### 3. Download engine libs
 
 Download the latest `assets_and_libs.zip` from [XRBEngine Releases](https://github.com/ashurrafiev/XRBEngine/releases) and extract it into `XRBEngine` folder.
-The file also includes assets from engine examples in `example_assets` folder. You can delete this folder if you like, but you won't be able to run the examples.
+The file also includes assets for the engine examples in `example_assets` folder. You can delete this folder if you like, but you won't be able to run the examples.
 
 ### 4. Download game assets
 
 Download the latest `Greenhouse.zip` from [Greenhouse Releases](https://github.com/ashurrafiev/Greenhouse/releases) and extract it into `Greenhouse` folder.
 
-> In addition to assets, the archive contains same libs as the engine, so you'll end up with duplicate library files in every project.
+> In addition to assets, the archive contains the same libs as the engine, so you'll end up with duplicate library files in every project.
 > This is done to simplify debugging and packaging of the game.
 
 ### 5. Import the project into Eclipse
