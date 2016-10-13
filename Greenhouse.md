@@ -16,7 +16,7 @@ See `readme.txt` for more info.
 
 The game uses the standard Eclipse builder.
 
-The following instructions assume you don't have XRB Engine set up. If you do, skips steps 1 and 3. You don't need to re-import XRBEngine.
+The following instructions assume you don't have [XRB Engine](https://github.com/ashurrafiev/XRBEngine) set up. If you do, skips steps 1 and 3. You don't need to re-import XRBEngine.
 
 ### 0. Pre-requisites
 
