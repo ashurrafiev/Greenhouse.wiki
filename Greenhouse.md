@@ -29,7 +29,7 @@ You must keep the name of the directory and the project as `XRBEngine`.
 
 If you don't want to use git, you can manually download a snapshot of the sources as a ZIP or TAR.GZ file from [XRBEngine Releases](https://github.com/ashurrafiev/XRBEngine/releases) and extract them into `XRBEngine` folder.
 
-### 2. Clone the engine sources
+### 2. Clone the game sources
 
 Clone the repository from git to the same parent folder as `XRBEngine`.
 I recomment to keep the name of the directory and the project as `Greenhouse`.
