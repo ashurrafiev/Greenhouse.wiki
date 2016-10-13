@@ -16,7 +16,7 @@ See `readme.txt` for more info.
 
 The game uses the standard Eclipse builder.
 
-The following instructions assume you don't have [XRB Engine](https://github.com/ashurrafiev/XRBEngine) set up. If you do, skips steps 1 and 3. You don't need to re-import XRBEngine.
+The following instructions assume you don't have [XRB Engine](https://github.com/ashurrafiev/XRBEngine) set up. If you do, skip steps 1 and 3. You don't need to re-import XRBEngine.
 
 ### 0. Pre-requisites
 
@@ -24,14 +24,14 @@ You need [Eclipse](https://eclipse.org) and [JDK](http://www.oracle.com/technetw
 
 ### 1. Clone the engine sources
 
-Clone the repository from git as usual.
+Clone the repository from GitHub as usual.
 You must keep the name of the directory and the project as `XRBEngine`.
 
 If you don't want to use git, you can manually download a snapshot of the sources as a ZIP or TAR.GZ file from [XRBEngine Releases](https://github.com/ashurrafiev/XRBEngine/releases) and extract them into `XRBEngine` folder.
 
 ### 2. Clone the game sources
 
-Clone the repository from git to the same parent folder as `XRBEngine`.
+Clone the repository from GitHub to the same parent folder as `XRBEngine`.
 I recomment to keep the name of the directory and the project as `Greenhouse`.
 
 If you don't want to use git, you can manually download a snapshot of the sources as a ZIP or TAR.GZ file from [Greenhouse Releases](https://github.com/ashurrafiev/Greenhouse/releases) and extract them into `Greenhouse` folder in the same parent folder as `XRBEngine`.
@@ -55,4 +55,4 @@ In the *Select root directory* box navigate to the parent folder of `XRBEngine` 
 Uncheck *Copy projects into workspace*. Click *Next*.
 
 If everything is done correctly, the projects should compile automatically and without errors.
-Run `com.xrbpowered.greenhouse.GreenhouseClient` to check that assets are loading okay.
+Run `com.xrbpowered.greenhouse.GreenhouseClient` to check that the assets are loading okay.
